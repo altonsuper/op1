@@ -1,0 +1,78 @@
+{
+    "projectType": "automation-toolkit",
+    "title": "Multi-Language Automation Toolkit",
+    "description": "A comprehensive automation toolkit with implementations in Python, Go, Node.js, and Rust. Includes file watching, API polling, task scheduling, health checking, log aggregation, web scraping, and multi-channel notifications.",
+    "server": {
+        "enabled": true,
+        "port": 8080,
+        "autoStart": false
+    },
+    "preview": {
+        "type": "terminal",
+        "url": "",
+        "showPreviewButton": true,
+        "previewButtonLabel": "Run Toolkit"
+    },
+    "commands": [
+        {
+            "name": "python:install",
+            "command": "cd automation-toolkit/python && pip install -r requirements.txt",
+            "description": "Install Python dependencies"
+        },
+        {
+            "name": "python:run",
+            "command": "cd automation-toolkit/python && python main.py",
+            "description": "Run Python automation toolkit"
+        },
+        {
+            "name": "go:install",
+            "command": "cd automation-toolkit/go && go mod download",
+            "description": "Install Go dependencies"
+        },
+        {
+            "name": "go:run",
+            "command": "cd automation-toolkit/go && go run main.go",
+            "description": "Run Go automation toolkit"
+        },
+        {
+            "name": "node:install",
+            "command": "cd automation-toolkit/node && npm install",
+            "description": "Install Node.js dependencies"
+        },
+        {
+            "name": "node:run",
+            "command": "cd automation-toolkit/node && node main.js",
+            "description": "Run Node.js automation toolkit"
+        },
+        {
+            "name": "rust:build",
+            "command": "cd automation-toolkit/rust && cargo build --release",
+            "description": "Build Rust automation toolkit"
+        },
+        {
+            "name": "rust:run",
+            "command": "cd automation-toolkit/rust && cargo run --release",
+            "description": "Run Rust automation toolkit"
+        },
+        {
+            "name": "test:all",
+            "command": "cd automation-toolkit/python && pytest -v && cd ../go && go test ./... && cd ../node && npm test && cd ../rust && cargo test",
+            "description": "Run all tests across languages"
+        },
+        {
+            "name": "lint:all",
+            "command": "cd automation-toolkit/python && black --check . && isort --check-only . && flake8 . && cd ../go && gofmt -l . && go vet ./... && cd ../node && npx prettier --check . && npx eslint . && cd ../rust && cargo fmt -- --check && cargo clippy -- -D warnings",
+            "description": "Run all linters"
+        }
+    ],
+    "export": {
+        "enabled": true,
+        "include": [
+            "automation-toolkit/",
+            "shared/",
+            ".github/",
+            "README.md",
+            ".gitignore"
+        ]
+    }
+}

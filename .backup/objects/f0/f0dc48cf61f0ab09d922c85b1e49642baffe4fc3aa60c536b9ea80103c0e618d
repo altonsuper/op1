@@ -1,0 +1,88 @@
+# Dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+node_modules/
+target/
+vendor/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+*.whl
+*.tgz
+automation-toolkit-*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Test coverage
+.coverage
+htmlcov/
+.coverage.*
+coverage.xml
+coverage.out
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Docker
+docker-compose.override.yml
+
+# Secrets
+*.pem
+*.key
+*.crt
+secrets/
+*.secret
+
+# Rust
+Cargo.lock
+
+# Go
+go.sum
+
+# Node
+package-lock.json
+yarn.lock
+
+# Python
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# IDE/Editor
+.project
+.classpath
+.settings/
+*.iml
+*.ipr
+*.iws

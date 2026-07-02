@@ -1,0 +1,36 @@
+{
+  "name": "automation-toolkit",
+  "version": "1.0.0",
+  "description": "Multi-language automation toolkit for Node.js",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "node --watch main.js"
+  },
+  "keywords": [
+    "automation",
+    "toolkit",
+    "file-watcher",
+    "api-poller",
+    "task-scheduler",
+    "health-checker",
+    "log-aggregator",
+    "web-scraper",
+    "notifications"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "axios": "^1.6.0",
+    "node-cron": "^3.0.3",
+    "winston": "^3.11.0",
+    "cheerio": "^1.0.0-rc.12",
+    "nodemailer": "^6.9.7",
+    "pino": "^8.16.0",
+    "pino-pretty": "^10.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0"
+  }
+}
